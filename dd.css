@@ -1,0 +1,79 @@
+.navbar{
+    display: flex;
+    justify-content:space-between;
+     align-items: center;
+  padding: 1rem 2rem;
+  background-color: rgb(245, 244, 246);
+
+}
+
+
+.navLinnk{
+    display: flex;
+  gap: 1.5rem;
+margin: 50px;
+
+}
+
+.navbutton{ 
+    border-radius:20px;
+
+padding: 0.5rem 1.5rem;
+color: #f8f8f8;
+background-color:  rgb(49, 9, 227);
+font-size: 1rem;
+border: none;
+cursor: pointer;
+}
+
+.divtext{
+
+    flex: 1 1 400px;
+    padding: 1rem;
+
+
+}
+
+
+.herotext{
+font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.besttext{
+color: black;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.pragraf{
+
+font-size: 20px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.divbutton{
+border-radius: 20px;
+padding: 20px;
+font-size: 30px;
+color: #f8f8f8;
+background-color: blue;
+padding-left: 30px;
+padding-right: 30px;
+
+
+}
+
+.projectnsbutto{
+border-radius: 20px;
+margin: 30px;
+ padding: 20px;
+ font-size: 30px;
+ color: blue;
+background-color: #f8f8f8;
+padding-left: 30px;
+padding-right: 30p;
+}
+ .img{ 
+margin: 400px 200px; 
+padding: -30px;
+margin-top: 200px;
+
+}
